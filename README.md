@@ -1,5 +1,7 @@
 # Agent Video Editing Skills: AI video editing and Remotion skills for Claude, Codex, Kiro and more
 
+**English** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Español](README.es.md)
+
 [![validate](https://github.com/iamaanahmad/agents-video-editing-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/iamaanahmad/agents-video-editing-skills/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
