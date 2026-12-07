@@ -203,4 +203,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Run `python scripts/validate.py` before 
 
 ## License and credits
 
-MIT. Started from ideas and workflows in [claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) by Digital Samba (MIT). See [NOTICE.md](NOTICE.md).
+MIT.

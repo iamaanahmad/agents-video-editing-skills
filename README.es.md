@@ -153,4 +153,4 @@ Consulta [CONTRIBUTING.md](CONTRIBUTING.md). Ejecuta `python scripts/validate.py
 
 ## Licencia y créditos
 
-MIT. Nació a partir de ideas y flujos de trabajo de [claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) de Digital Samba (MIT). Consulta [NOTICE.md](NOTICE.md).
+MIT.

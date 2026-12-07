@@ -153,4 +153,4 @@ Windows PowerShell 用法相同,使用 `python`,路径用正斜杠或加引号,�
 
 ## 许可证与致谢
 
-MIT。起步时参考了 Digital Samba 的 [claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit)(MIT)中的思路和工作流。见 [NOTICE.md](NOTICE.md)。
+MIT.

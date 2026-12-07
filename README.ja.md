@@ -153,4 +153,4 @@ Windows PowerShell でも同様です。`python` を使い、パスはスラッ�
 
 ## ライセンスとクレジット
 
-MIT。Digital Samba の [claude-code-video-toolkit](https://github.com/digitalsamba/claude-code-video-toolkit)(MIT)のアイデアとワークフローから始まりました。[NOTICE.md](NOTICE.md) を参照してください。
+MIT.
