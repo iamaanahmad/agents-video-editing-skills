@@ -1,6 +1,6 @@
 ---
 name: voiceover-tts
-description: Generate and time narration with text-to-speech (ElevenLabs, OpenAI TTS, Kokoro, Piper) or prepare a recorded voice - script prep, per-scene audio files, pacing, pronunciation, cleanup and loudness. Use when the user needs a voiceover, narration, dubbing, or voice cloning guidance.
+description: Generate and time narration with text-to-speech (ElevenLabs, OpenAI TTS, Kokoro, Piper, Fish Speech, Chatterbox) or prepare a recorded voice - script prep, per-scene audio files, pacing, pronunciation, cleanup and loudness. Use when the user needs a voiceover, narration, dubbing, or voice cloning guidance.
 ---
 
 # Voiceover and TTS
@@ -13,8 +13,10 @@ Voiceover drives the timeline. Generate it before building visuals.
 |---|---|---|---|
 | ElevenLabs | Cloud API | Best naturalness, voice cloning | Paid; clone only voices you have consent for |
 | OpenAI TTS | Cloud API | Simple, consistent | Limited voice choice |
-| Kokoro | Local | Free, good quality, offline | Needs Python setup |
-| Piper | Local | Fast, runs on CPU | Less expressive |
+| Kokoro | Local | Good quality, offline | Needs Python setup; check model license |
+| Piper | Local | Fast, runs on CPU | Less expressive; check voice-model license |
+| Fish Speech | Local | Natural-sounding speech and voice cloning options | Model/runtime setup; clone only with explicit permission and check model license |
+| Chatterbox | Local | Expressive speech generation | Runtime/model requirements vary; check model license and obtain consent for voice cloning |
 | Recorded human | Mic | Most authentic | Needs cleanup |
 
 Keep API keys in environment variables or a `.env` file that is git-ignored. Never print or commit them.
@@ -90,3 +92,7 @@ Then mix with music in `audio-mixing` and caption using `captions-subtitles`.
 - Clone a voice only with the speaker's explicit permission.
 - Disclose synthetic voice where platform rules or law require it.
 - Check the TTS provider's license for commercial use.
+- For Fish Speech and Chatterbox, follow the current official project instructions and model card; do not assume that model weights, voice samples, or generated output have identical licenses.
+- As of December 2026, the official Chatterbox repository says it is archived and unsupported; verify its current status before relying on it. Its generated audio includes watermarking; do not remove or misrepresent it.
+
+Official projects: [Fish Speech](https://github.com/fishaudio/fish-speech) and [Chatterbox](https://github.com/resemble-ai/chatterbox).

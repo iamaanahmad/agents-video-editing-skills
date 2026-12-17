@@ -1,6 +1,6 @@
 ---
 name: captions-subtitles
-description: Create, edit, translate and burn in captions and subtitles - transcribe speech with Whisper, write SRT/VTT/ASS files, style them, and hard-burn word-highlight captions for Shorts, Reels and TikTok. Use for any captioning, subtitle, transcript or accessibility request.
+description: Create, edit, translate and burn in captions and subtitles - transcribe speech with Whisper, faster-whisper, or whisper.cpp, write SRT/VTT/ASS files, style them, and hard-burn word-highlight captions for Shorts, Reels and TikTok. Use for any captioning, subtitle, transcript or accessibility request.
 ---
 
 # Captions and Subtitles
@@ -13,6 +13,9 @@ Most social video is watched muted. Captions are part of the edit, not an extra.
 # openai-whisper (pip install openai-whisper)
 whisper audio.mp3 --model small --language en --output_format srt --output_dir captions/
 
+# whisper.cpp: use the model file installed for your build
+whisper-cli -m models/ggml-small.en.bin -f audio.wav -osrt -of captions/transcript
+
 # faster-whisper (pip install faster-whisper): faster, lower memory, word timestamps
 python - <<'PY'
 from faster_whisper import WhisperModel
@@ -23,6 +26,8 @@ for s in segments:
         print(f"{w.start:.2f}\t{w.end:.2f}\t{w.word}")
 PY
 ```
+
+For whisper.cpp, follow the current build and model-download instructions in the official repository. CLI binary names and options can differ between releases or packaged builds; check `whisper-cli --help`.
 
 Extract clean audio first for better results:
 
@@ -102,3 +107,5 @@ Colors in ASS are `&HAABBGGRR` (blue-green-red order, alpha first).
 ## Translate
 
 Translate cue text, not timing. Keep line limits per language (German and Finnish run longer, so re-wrap). Have a native reader check when the video is public.
+
+Official whisper.cpp project: [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp).

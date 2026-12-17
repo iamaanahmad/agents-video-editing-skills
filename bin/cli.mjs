@@ -91,7 +91,7 @@ function mdBlock(skills, skillsRel) {
   return lines.join('\n') + '\n';
 }
 
-const DESC = 'Video creation and editing workflows - FFmpeg, Remotion, moviepy, captions, voiceover, export, QA.';
+const DESC = 'Video creation and editing workflows - FFmpeg, HyperFrames, coding animation, 3D, local AI video, captions, audio, export, QA.';
 function wrapSpecial(rulePath, block) {
   if (rulePath.startsWith('.kiro/steering/')) {
     return [`---\ninclusion: auto\nname: video-editing-skills\ndescription: ${DESC}\n---\n\n`, block];

@@ -1,4 +1,4 @@
-# Agent Video Editing Skills: AI video editing and Remotion skills for Claude, Codex, Kiro and more
+# Agent Video Editing Skills: AI video editing workflows for Claude, Codex, Kiro and more
 
 **English** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Español](README.es.md)
 
@@ -7,7 +7,7 @@
 
 **agents-video-editing-skills** is an open-source collection of video editing skills for AI coding agents. It works as a video editing skill for Claude Code, and as an AI video editing skill for OpenAI Codex, Kiro, GitHub Copilot, Antigravity, Windsurf, Cursor, Gemini CLI, Cline, OpenCode and Zed.
 
-Each skill is an open-standard `SKILL.md` folder. One installer puts them where each agent looks for them. Your agent then gets practical playbooks for FFmpeg, Remotion, moviepy, captions, voiceover, audio mixing, screen recordings, vertical shorts, platform export and quality checks.
+Each skill is an open-standard `SKILL.md` folder. One installer puts them where each agent looks for them. Your agent then gets practical playbooks for FFmpeg, HyperFrames, Remotion, Manim, Motion Canvas, Blender, Three.js, ComfyUI/Wan, captions, voiceover, audio production, desktop editors, platform export and quality checks.
 
 **Jump to:** [Quick start](#quick-start) · [Skills](#skills) · [Remotion agent skill](#remotion-agent-skill) · [Supported agents](#where-each-agent-reads-from) · [FAQ](#faq)
 
@@ -19,6 +19,8 @@ Each skill is an open-standard `SKILL.md` folder. One installer puts them where 
 - "Mix music under the narration and normalize the loudness to -14 LUFS."
 - "Record a scripted demo of my web app and cut out the dead time."
 - "Check this render before I send it: resolution, audio, black frames."
+- "Generate a short Wan 2.2 shot locally, then add readable captions and export it."
+- "Separate the vocals from this licensed track and mix the instrumental under narration."
 
 ## Quick start
 
@@ -74,11 +76,23 @@ Verify an install by listing the target folder (for example `.claude/skills/ffmp
 | `video-editing-router` | Start here. Picks the route and companion skills |
 | `video-planning` | Brief, script, scene list, frame math |
 | `ffmpeg-essentials` | Trim, join, resize, compress, speed, fades, GIF, troubleshooting |
+| `desktop-video-editing` | OpenCut timeline guidance, LosslessCut trims, export checks |
+| `video-footage-sourcing` | Rights-aware yt-dlp source acquisition |
 | `platform-export` | YouTube, X, LinkedIn, Instagram, TikTok, web. Ships `export_platforms.py` |
+| `hyperframes-html-video` | HTML/CSS/JavaScript compositions rendered as video |
 | `remotion-programmatic-video` | Videos as React code, narration-synced scenes |
+| `motion-canvas-video` | TypeScript scenes and timeline-driven vector animation |
+| `manim-technical-animation` | Mathematical and scientific explainers in Manim Community |
 | `moviepy-python-video` | Python composition (moviepy 2.x), text overlays |
+| `threejs-video-scenes` | Browser-based 3D scenes and deterministic frame capture |
+| `blender-video-production` | 3D modeling, animation, and offline rendering |
+| `comfyui-ai-video` | Local ComfyUI image/video workflows, including Wan 2.2 |
+| `rembg-background-cutouts` | Transparent still-image cutouts for compositing |
 | `captions-subtitles` | Whisper, SRT/ASS, burned-in and word-highlight captions |
-| `voiceover-tts` | TTS engines, per-scene audio, pacing, cleanup |
+| `voiceover-tts` | TTS engines including Fish Speech and Chatterbox, pacing, cleanup |
+| `demucs-stem-separation` | Separate vocals, accompaniment, drums, and bass |
+| `audiocraft-audio-generation` | Locally generated music and sound-effect drafts |
+| `tonejs-programmatic-audio` | Timeline-synchronized browser synthesis |
 | `audio-mixing` | Ducking, loudness (LUFS), noise cleanup, music |
 | `screen-recording-demos` | Scripted Playwright recordings, polish, sync |
 | `vertical-shorts` | 9:16 reframing, safe zones, hooks |
@@ -144,9 +158,13 @@ docs/                      compatibility notes
 |---|---|
 | Python 3.9+ | installer, validator, helper scripts (standard library only) |
 | FFmpeg and ffprobe | most skills |
-| Node.js (current LTS) | Remotion |
+| Node.js (current LTS) | Remotion, HyperFrames, Motion Canvas, Tone.js |
+| Manim Community Edition | mathematical and technical animations |
+| Blender | 3D scene creation and rendering |
+| ComfyUI, compatible models and supported hardware | optional local AI image/video generation |
 | `moviepy>=2`, `pillow` | moviepy skill |
-| `openai-whisper` or `faster-whisper` | transcription in the captions skill |
+| `openai-whisper`, `faster-whisper`, or whisper.cpp | transcription in the captions skill |
+| rembg, Demucs, AudioCraft | optional local image/audio model workflows |
 | `playwright` | scripted screen recordings |
 
 Skills check for what they need and say so before running.

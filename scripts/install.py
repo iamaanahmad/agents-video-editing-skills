@@ -84,11 +84,11 @@ def wrap_special(path: str, block: str) -> tuple[str, str]:
     """Return (header, block) with any front matter an agent-specific file needs."""
     if path.startswith(".kiro/steering/"):
         header = ("---\ninclusion: auto\nname: video-editing-skills\n"
-                  "description: Video creation and editing workflows - FFmpeg, Remotion, moviepy, captions, voiceover, export, QA.\n---\n\n")
+                  "description: Video creation and editing workflows - FFmpeg, HyperFrames, coding animation, 3D, local AI video, captions, audio, export, QA.\n---\n\n")
         return header, block
     if path.startswith(".windsurf/rules/"):
         header = ("---\ntrigger: model_decision\n"
-                  "description: Video creation and editing workflows - FFmpeg, Remotion, moviepy, captions, voiceover, export, QA.\n---\n\n")
+                  "description: Video creation and editing workflows - FFmpeg, HyperFrames, coding animation, 3D, local AI video, captions, audio, export, QA.\n---\n\n")
         return header, block
     return "", block
 
